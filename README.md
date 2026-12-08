@@ -1,5 +1,7 @@
-# Nadia Jiang
+# ECO-SYS Polyglot Build System
 
-![ Nadia Jiang ](https://github.com/jiangbonadia.png?size=200)
+**Domain:** Languages and application stacks
 
-GitHub profile: https://github.com/jiangbonadia
+**Project concept:** Explore interoperable patterns and adapters across language, framework, and application toolchains.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
