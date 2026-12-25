@@ -1,5 +1,5 @@
 {
-  "name": "eco-polyglot-build-system",
+  "name": "@eco/polyglot-build-system",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
